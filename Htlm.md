@@ -1,6 +1,4 @@
-#   
-# Htlm   
-  
+
 <!DOCTYPE html>  
 <html lang="en">  
 <head>  
@@ -82,15 +80,8 @@
   
   <script src="app.js"></script>  
 </body>  
-</html>  
+</html>
   
-  
-  
-  
-  
-  
-  
-Map & custom marker styling ..  
   
 #map {  
   height: 100%;  
@@ -105,8 +96,7 @@ Map & custom marker styling ..
 }  
   
   
-  
-Routing ,fare calculations and live driver animation  
+
   
 // Coordinates (Centered around a sample city location)  
 const pickupCoords = [28.6139, 77.2090];  
